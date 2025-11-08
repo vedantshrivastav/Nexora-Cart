@@ -1,0 +1,1 @@
+{"root":["./src/seed.ts","./src/server.ts","./src/db/config.ts","./src/db/models/cart.ts","./src/db/models/user.ts","./src/db/models/product.ts","./src/routes/route.ts"],"version":"5.8.3"}
